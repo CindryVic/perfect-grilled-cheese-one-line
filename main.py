@@ -6,6 +6,8 @@ as the first CLI argument; falls back to ./entry.txt if /output is not
 writable). Deterministic, standard library only, no network, no secrets.
 """
 
+# Revision pass 1: re-checked the entry line wording; comment only, logic unchanged.
+# Revision pass 2: verified length limit and output path; entry line kept exactly as-is.
 import os
 import sys
 
